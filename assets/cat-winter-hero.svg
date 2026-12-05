@@ -1,241 +1,229 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="100%" role="img" aria-label="Cozy Cat and Winter Night Hero Banner for Labdhi Shah">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="100%" role="img" aria-label="Aesthetic winter scene with a moving calico cat for Labdhi Shah">
   <defs>
-    <linearGradient id="nightSky" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070d19" />
-      <stop offset="55%" stop-color="#0f1f3a" />
-      <stop offset="100%" stop-color="#172e52" />
+    <linearGradient id="pastelSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f2ea" />
+      <stop offset="55%" stop-color="#eaeff5" />
+      <stop offset="100%" stop-color="#dce6f2" />
     </linearGradient>
 
-    <linearGradient id="auroraRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
-      <stop offset="35%" stop-color="#22d3ee" stop-opacity="0.16" />
-      <stop offset="70%" stop-color="#a78bfa" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
-    </linearGradient>
-
-    <radialGradient id="moonAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.45" />
-      <stop offset="55%" stop-color="#7dd3fc" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
+    <radialGradient id="winterSun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8eb" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#fde8d7" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#fde8d7" stop-opacity="0" />
     </radialGradient>
 
-    <linearGradient id="snowLedge" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc" />
-      <stop offset="100%" stop-color="#cbd5e1" />
+    <linearGradient id="snowGround" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#eef2f6" />
     </linearGradient>
 
-    <linearGradient id="catBodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1e293b" />
-      <stop offset="100%" stop-color="#0f172a" />
-    </linearGradient>
-
-    <clipPath id="heroClip">
+    <clipPath id="cardClip">
       <rect x="2" y="2" width="916" height="336" rx="18" ry="18" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#heroClip)">
-    <!-- Night Sky -->
-    <rect x="2" y="2" width="916" height="336" fill="url(#nightSky)" />
+  <g clip-path="url(#cardClip)">
+    <!-- Soft Pastel Winter Sky -->
+    <rect x="2" y="2" width="916" height="336" fill="url(#pastelSky)" />
 
-    <!-- Subtle Aurora -->
-    <path d="M-40,105 Q220,40 480,95 T960,70 L960,165 Q680,190 440,135 T-40,165 Z" fill="url(#auroraRibbon)">
-      <animate attributeName="d" dur="14s" repeatCount="indefinite"
-        values="M-40,105 Q220,40 480,95 T960,70 L960,165 Q680,190 440,135 T-40,165 Z;
-                M-40,90 Q240,70 500,60 T960,95 L960,175 Q680,150 450,155 T-40,145 Z;
-                M-40,105 Q220,40 480,95 T960,70 L960,165 Q680,190 440,135 T-40,165 Z" />
-    </path>
+    <!-- Soft Warm Winter Sun Glow -->
+    <circle cx="805" cy="78" r="68" fill="url(#winterSun)" />
+    <circle cx="805" cy="78" r="24" fill="#fffaf0" opacity="0.9" />
 
-    <!-- Twinkling Stars -->
-    <g fill="#e0f2fe">
-      <circle cx="95" cy="42" r="1.3" opacity="0.6">
-        <animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.4s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="240" cy="30" r="1.5" opacity="0.7">
-        <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.9s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="410" cy="48" r="1.2" opacity="0.55">
-        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.1s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="565" cy="36" r="1.6" opacity="0.75">
-        <animate attributeName="opacity" values="0.35;1;0.35" dur="3.1s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="655" cy="72" r="1.2" opacity="0.6">
-        <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.8s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="745" cy="44" r="1.4" opacity="0.7">
-        <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.7s" repeatCount="indefinite" />
-      </circle>
+    <!-- Distant Dusty Lavender-Blue Hills -->
+    <path d="M450,285 Q590,220 735,264 T920,248 L920,340 L450,340 Z" fill="#cfdbe8" opacity="0.7" />
+    <path d="M540,295 Q690,245 830,278 T920,270 L920,340 L540,340 Z" fill="#dfe7f0" opacity="0.85" />
+
+    <!-- Muted Sage Pine Trees -->
+    <g fill="#84a59d" opacity="0.85">
+      <polygon points="595,280 612,226 629,280" />
+      <polygon points="622,282 636,240 650,282" fill="#6b9080" />
+      <polygon points="845,278 864,218 883,278" fill="#6b9080" />
+      <polygon points="875,280 890,234 905,280" />
     </g>
 
-    <!-- Crescent Moon -->
-    <circle cx="842" cy="68" r="46" fill="url(#moonAura)" />
-    <path d="M848,44 A22,22 0 1,0 865,82 A17,17 0 1,1 848,44 Z" fill="#f0f9ff" />
+    <!-- Snowy Foreground -->
+    <path d="M0,290 Q240,278 520,288 T920,276 L920,340 L0,340 Z" fill="url(#snowGround)" />
+    <path d="M0,308 Q320,296 640,308 T920,298 L920,340 L0,340 Z" fill="#e5ebf2" opacity="0.55" />
 
-    <!-- Distant Snowy Hills & Pines (Right Background) -->
-    <path d="M510,295 Q635,245 760,278 T920,268 L920,340 L510,340 Z" fill="#1e3a5f" opacity="0.55" />
-    <g fill="#0c1b33" opacity="0.85">
-      <polygon points="575,286 590,240 605,286" />
-      <polygon points="602,286 614,250 626,286" />
-      <polygon points="868,284 883,234 898,284" />
-    </g>
+    <!-- Moving Calico Cat Walking Across the Snowy Path -->
+    <g>
+      <!-- Smooth horizontal walk loop with soft edge fade -->
+      <animateTransform attributeName="transform" type="translate"
+        values="520,240; 895,240" dur="11s" repeatCount="indefinite" />
+      <animate attributeName="opacity"
+        values="0; 1; 1; 0" keyTimes="0; 0.08; 0.9; 1" dur="11s" repeatCount="indefinite" />
 
-    <!-- Snowy Sill / Ground -->
-    <path d="M0,294 Q240,282 520,292 T920,284 L920,340 L0,340 Z" fill="url(#snowLedge)" />
-    <path d="M0,308 Q300,298 620,310 T920,302 L920,340 L0,340 Z" fill="#e2e8f0" opacity="0.75" />
-
-    <!-- Cozy Steaming Cocoa Mug (next to the cat) -->
-    <g transform="translate(664, 246)">
-      <!-- Steam Wisps -->
-      <path d="M12,-4 Q8,-14 14,-22 T12,-36" fill="none" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round" opacity="0.65">
-        <animate attributeName="opacity" values="0.2;0.75;0.2" dur="3s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" type="translate" values="0,2; 0,-4; 0,2" dur="3s" repeatCount="indefinite" />
-      </path>
-      <path d="M22,-6 Q26,-16 20,-24 T23,-38" fill="none" stroke="#e0f2fe" stroke-width="1.6" stroke-linecap="round" opacity="0.55">
-        <animate attributeName="opacity" values="0.15;0.65;0.15" dur="3.6s" begin="-1.2s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" type="translate" values="0,3; 0,-3; 0,3" dur="3.6s" begin="-1.2s" repeatCount="indefinite" />
-      </path>
-      <!-- Mug Handle & Body -->
-      <path d="M30,10 C39,10 39,26 30,26" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" />
-      <rect x="2" y="4" width="29" height="30" rx="5" fill="#0284c7" stroke="#7dd3fc" stroke-width="1.2" />
-      <ellipse cx="16.5" cy="5" rx="13.5" ry="3.5" fill="#7c2d12" />
-      <!-- Tiny Snowflake on Mug -->
-      <circle cx="16.5" cy="19" r="2.2" fill="#e0f2fe" opacity="0.9" />
-    </g>
-
-    <!-- Cute Midnight Tuxedo Cat with Winter Scarf -->
-    <g transform="translate(768, 212)">
-      <!-- Gently Swaying Tail -->
+      <!-- Gentle walking bob -->
       <g>
-        <path d="M26,64 C56,64 68,38 56,16 C52,9 44,11 47,18 C55,34 46,52 24,54 Z" fill="#1e293b" stroke="#334155" stroke-width="1" />
-        <animateTransform attributeName="transform" type="rotate" values="-4 26 60; 5 26 60; -4 26 60" dur="4.2s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0; 0,-3; 0,0; 0,-3; 0,0" dur="0.9s" repeatCount="indefinite" />
+
+        <!-- Calico Tail (Cream with Ginger & Espresso patches, wagging) -->
+        <g>
+          <path d="M-24,18 C-44,14 -52,-4 -42,-16 C-38,-21 -31,-17 -35,-11 C-42,-1 -35,9 -20,12 Z"
+            fill="#fffdf9" stroke="#cfc6bc" stroke-width="1" />
+          <path d="M-43,-6 C-45,-12 -41,-17 -35,-14 C-34,-9 -38,-4 -43,-6 Z" fill="#e07a38" />
+          <path d="M-39,7 C-43,3 -42,-3 -37,-3 C-34,1 -35,6 -39,7 Z" fill="#3d342f" />
+          <animateTransform attributeName="transform" type="rotate"
+            values="-8 -22 15; 10 -22 15; -8 -22 15" dur="1.4s" repeatCount="indefinite" />
+        </g>
+
+        <!-- Back Legs (Animated stride) -->
+        <g>
+          <rect x="-18" y="24" width="7" height="19" rx="3.5" fill="#fffdf9" stroke="#cfc6bc" stroke-width="0.9" />
+          <animateTransform attributeName="transform" type="rotate"
+            values="18 -14 24; -18 -14 24; 18 -14 24" dur="0.9s" repeatCount="indefinite" />
+        </g>
+        <g>
+          <rect x="8" y="24" width="7" height="19" rx="3.5" fill="#fffdf9" stroke="#cfc6bc" stroke-width="0.9" />
+          <animateTransform attributeName="transform" type="rotate"
+            values="-18 11 24; 18 11 24; -18 11 24" dur="0.9s" repeatCount="indefinite" />
+        </g>
+
+        <!-- Cat Body (Cream base + Calico Ginger & Espresso patches) -->
+        <ellipse cx="0" cy="16" rx="26" ry="16" fill="#fffdf9" stroke="#cfc6bc" stroke-width="1" />
+        <!-- Ginger saddle patch -->
+        <path d="M-16,4 Q-2,-2 10,6 Q4,18 -12,16 Q-20,12 -16,4 Z" fill="#e07a38" opacity="0.92" />
+        <!-- Espresso patch -->
+        <path d="M-22,12 Q-14,10 -12,20 Q-20,25 -24,18 Z" fill="#3d342f" opacity="0.9" />
+        <path d="M8,10 Q18,8 21,17 Q14,22 8,16 Z" fill="#3d342f" opacity="0.88" />
+
+        <!-- Front Legs (Animated stride) -->
+        <g>
+          <rect x="-12" y="24" width="7" height="19" rx="3.5" fill="#fffdf9" stroke="#cfc6bc" stroke-width="0.9" />
+          <animateTransform attributeName="transform" type="rotate"
+            values="-18 -8 24; 18 -8 24; -18 -8 24" dur="0.9s" repeatCount="indefinite" />
+        </g>
+        <g>
+          <rect x="14" y="24" width="7" height="19" rx="3.5" fill="#fffdf9" stroke="#cfc6bc" stroke-width="0.9" />
+          <animateTransform attributeName="transform" type="rotate"
+            values="18 17 24; -18 17 24; 18 17 24" dur="0.9s" repeatCount="indefinite" />
+        </g>
+
+        <!-- Cozy Sage Winter Scarf -->
+        <path d="M10,5 Q20,11 28,4 Q30,10 24,14 Q16,17 8,11 Z" fill="#6b9080" />
+        <path d="M12,11 L18,12 L15,24 L9,22 Z" fill="#52796f" />
+
+        <!-- Cat Head (Facing Right) -->
+        <g transform="translate(24, -2)">
+          <!-- Left Ear (Ginger) -->
+          <polygon points="-11,-10 -14,-26 -1,-16" fill="#e07a38" stroke="#cfc6bc" stroke-width="0.8" />
+          <polygon points="-10,-12 -12,-22 -3,-15" fill="#f2b5b5" opacity="0.85" />
+          <!-- Right Ear (Espresso) -->
+          <polygon points="3,-14 11,-27 14,-10" fill="#3d342f" stroke="#cfc6bc" stroke-width="0.8" />
+          <polygon points="5,-13 10,-22 12,-12" fill="#f2b5b5" opacity="0.8" />
+
+          <!-- Head Base -->
+          <ellipse cx="2" cy="-2" rx="16" ry="14" fill="#fffdf9" stroke="#cfc6bc" stroke-width="1" />
+          <!-- Calico Face Patches -->
+          <path d="M-12,-8 Q-3,-16 3,-7 Q-3,-1 -12,-4 Z" fill="#e07a38" opacity="0.92" />
+          <path d="M6,-13 Q15,-10 16,-2 Q9,-1 6,-8 Z" fill="#3d342f" opacity="0.9" />
+
+          <!-- Eyes (Sage/Amber with blink) -->
+          <g>
+            <circle cx="-2" cy="-2" r="2.4" fill="#3f6212" />
+            <circle cx="-1.5" cy="-2.5" r="0.9" fill="#ffffff" />
+            <circle cx="9" cy="-2" r="2.4" fill="#3f6212" />
+            <circle cx="9.5" cy="-2.5" r="0.9" fill="#ffffff" />
+            <animateTransform attributeName="transform" type="scale" additive="sum"
+              values="1 1; 1 1; 1 0.1; 1 1; 1 1" keyTimes="0; 0.46; 0.5; 0.54; 1" dur="4.8s" repeatCount="indefinite" />
+          </g>
+
+          <!-- Pink Nose & Smile -->
+          <polygon points="2.5,2 6.5,2 4.5,4.5" fill="#e5989b" />
+          <path d="M1,6 Q2.8,7.8 4.5,5.2 Q6.2,7.8 8,6" fill="none" stroke="#8d8278" stroke-width="1" stroke-linecap="round" />
+
+          <!-- Whiskers -->
+          <g stroke="#a89f96" stroke-width="0.8" stroke-linecap="round">
+            <line x1="-8" y1="2" x2="-18" y2="0" />
+            <line x1="-8" y1="4.5" x2="-18" y2="5.5" />
+            <line x1="13" y1="2" x2="23" y2="0" />
+            <line x1="13" y1="4.5" x2="23" y2="5.5" />
+          </g>
+        </g>
       </g>
-
-      <!-- Cat Body -->
-      <ellipse cx="0" cy="36" rx="34" ry="40" fill="url(#catBodyGrad)" stroke="#334155" stroke-width="1.2" />
-      <!-- White Tuxedo Chest -->
-      <path d="M-12,10 Q0,48 12,10 Q0,18 -12,10 Z" fill="#f8fafc" opacity="0.95" />
-
-      <!-- Cozy Winter Scarf -->
-      <path d="M-24,4 Q0,16 24,4 Q27,12 20,16 Q0,24 -20,16 Q-27,12 -24,4 Z" fill="#38bdf8" />
-      <path d="M10,12 L22,10 L26,38 L14,36 Z" fill="#0ea5e9" stroke="#7dd3fc" stroke-width="0.8" />
-      <!-- Scarf Stripes -->
-      <line x1="13" y1="22" x2="23" y2="21" stroke="#e0f2fe" stroke-width="2" />
-      <line x1="14" y1="30" x2="25" y2="29" stroke="#e0f2fe" stroke-width="2" />
-
-      <!-- Cat Ears -->
-      <polygon points="-28,-22 -34,-54 -8,-34" fill="#1e293b" stroke="#334155" stroke-width="1" />
-      <polygon points="-25,-25 -29,-46 -13,-33" fill="#fda4af" opacity="0.85" />
-      <polygon points="28,-22 34,-54 8,-34" fill="#1e293b" stroke="#334155" stroke-width="1" />
-      <polygon points="25,-25 29,-46 13,-33" fill="#fda4af" opacity="0.85" />
-
-      <!-- Cat Head -->
-      <ellipse cx="0" cy="-16" rx="33" ry="27" fill="#1e293b" stroke="#334155" stroke-width="1.2" />
-
-      <!-- Expressive Golden-Amber Eyes (with subtle blink) -->
-      <g>
-        <ellipse cx="-12" cy="-18" rx="5.5" ry="6.2" fill="#fbbf24" />
-        <ellipse cx="-12" cy="-18" rx="2.4" ry="4.5" fill="#0f172a" />
-        <circle cx="-13.8" cy="-20.2" r="1.5" fill="#ffffff" />
-
-        <ellipse cx="12" cy="-18" rx="5.5" ry="6.2" fill="#fbbf24" />
-        <ellipse cx="12" cy="-18" rx="2.4" ry="4.5" fill="#0f172a" />
-        <circle cx="10.2" cy="-20.2" r="1.5" fill="#ffffff" />
-
-        <animateTransform attributeName="transform" type="scale" additive="sum"
-          values="1 1; 1 1; 1 0.1; 1 1; 1 1" keyTimes="0; 0.47; 0.5; 0.53; 1" dur="5.5s" repeatCount="indefinite" />
-      </g>
-
-      <!-- Cute Nose & Smile -->
-      <polygon points="-3,-10 3,-10 0,-6.5" fill="#fb7185" />
-      <path d="M-5,-4 Q-2.5,-1.5 0,-5 Q2.5,-1.5 5,-4" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" />
-
-      <!-- Whiskers -->
-      <g stroke="#94a3b8" stroke-width="1" stroke-linecap="round" opacity="0.75">
-        <line x1="-22" y1="-13" x2="-40" y2="-16" />
-        <line x1="-22" y1="-9" x2="-41" y2="-8" />
-        <line x1="22" y1="-13" x2="40" y2="-16" />
-        <line x1="22" y1="-9" x2="41" y2="-8" />
-      </g>
-
-      <!-- Little Front Paws -->
-      <ellipse cx="-14" cy="74" rx="9" ry="5.5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8" />
-      <ellipse cx="14" cy="74" rx="9" ry="5.5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8" />
     </g>
 
-    <!-- Left Side: Clean Editorial Intro -->
+    <!-- Left Side: Clean Editorial Intro (No Emojis, No CGPA) -->
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
       <!-- Top Pill -->
-      <rect x="44" y="42" width="224" height="26" rx="13" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
-      <text x="156" y="59" text-anchor="middle" font-size="11.5" font-weight="600" fill="#7dd3fc" letter-spacing="0.6">
-        ❄️ WINTER 2026  ·  MIT-WPU '29
+      <rect x="44" y="42" width="212" height="26" rx="13" fill="#f3e3da" stroke="#e07a38" stroke-opacity="0.35" stroke-width="1" />
+      <text x="150" y="59" text-anchor="middle" font-size="11" font-weight="700" fill="#a84e24" letter-spacing="0.8">
+        WINTER 2026  ·  MIT-WPU, PUNE
       </text>
 
       <!-- Main Name -->
-      <text x="44" y="114" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.3">
+      <text x="44" y="114" font-size="38" font-weight="800" fill="#1e293b" letter-spacing="-0.4">
         Hi, I'm Labdhi Shah
       </text>
 
       <!-- Tagline -->
-      <text x="44" y="146" font-size="16" font-weight="500" fill="#bae6fd">
-        BTech CSE (AI &amp; Data Science)  ·  Applied ML, CV &amp; Full-Stack
+      <text x="44" y="146" font-size="15.5" font-weight="500" fill="#475569">
+        BTech CSE (AI &amp; Data Science)  ·  Applied ML, Computer Vision &amp; Full-Stack
       </text>
 
-      <!-- Info Rows -->
-      <g font-size="13.5" fill="#e2e8f0">
-        <rect x="44" y="172" width="495" height="32" rx="8" fill="#0f172a" fill-opacity="0.65" stroke="#38bdf8" stroke-opacity="0.22" />
-        <text x="58" y="193" fill="#e2e8f0">
-          🐾 <tspan font-weight="600" fill="#7dd3fc">Building:</tspan> Terrain · VibePune · Loan Risk Prediction Platform
+      <!-- Clean Frosted Cream Info Cards -->
+      <g font-size="13.2" fill="#334155">
+        <rect x="44" y="172" width="470" height="32" rx="8" fill="#ffffff" fill-opacity="0.8" stroke="#d8d2c9" />
+        <text x="58" y="193">
+          <tspan font-weight="700" fill="#c25e32">Building</tspan>
+          <tspan fill="#64748b">  —  </tspan>
+          Terrain · VibePune · Loan Risk Prediction Platform
         </text>
 
-        <rect x="44" y="212" width="495" height="32" rx="8" fill="#0f172a" fill-opacity="0.65" stroke="#38bdf8" stroke-opacity="0.22" />
-        <text x="58" y="233" fill="#e2e8f0">
-          ✨ <tspan font-weight="600" fill="#7dd3fc">Mentoring:</tspan> Breadcrumb (CSI R&amp;I) · AIR 30 Future Tech Olympiad
+        <rect x="44" y="212" width="470" height="32" rx="8" fill="#ffffff" fill-opacity="0.8" stroke="#d8d2c9" />
+        <text x="58" y="233">
+          <tspan font-weight="700" fill="#52796f">Mentoring</tspan>
+          <tspan fill="#64748b">  —  </tspan>
+          Breadcrumb (CSI R&amp;I) · DawaiCheck
         </text>
 
-        <rect x="44" y="252" width="495" height="32" rx="8" fill="#0f172a" fill-opacity="0.65" stroke="#38bdf8" stroke-opacity="0.22" />
-        <text x="58" y="273" fill="#e2e8f0">
-          📍 <tspan font-weight="600" fill="#7dd3fc">Pune, India</tspan> · CGPA 9.7 · Open to AI/ML &amp; Full-Stack Internships
+        <rect x="44" y="252" width="470" height="32" rx="8" fill="#ffffff" fill-opacity="0.8" stroke="#d8d2c9" />
+        <text x="58" y="273">
+          <tspan font-weight="700" fill="#475569">Focus</tspan>
+          <tspan fill="#64748b">  —  </tspan>
+          Applied ML · Computer Vision · Full-Stack Systems
         </text>
       </g>
     </g>
 
-    <!-- Animated Falling Snowflakes -->
+    <!-- Soft Falling Snowflakes -->
     <g fill="#ffffff">
-      <circle cx="55" cy="-10" r="2.6" opacity="0.85">
-        <animate attributeName="cy" from="-10" to="345" dur="7s" repeatCount="indefinite" />
-        <animate attributeName="cx" values="55;70;50;55" dur="7s" repeatCount="indefinite" />
+      <circle cx="65" cy="-10" r="2.8" opacity="0.9">
+        <animate attributeName="cy" from="-10" to="345" dur="7.2s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="65;78;60;65" dur="7.2s" repeatCount="indefinite" />
       </circle>
-      <circle cx="155" cy="-10" r="2.0" opacity="0.7">
-        <animate attributeName="cy" from="-10" to="345" dur="8.6s" begin="-2s" repeatCount="indefinite" />
+      <circle cx="170" cy="-10" r="2.2" opacity="0.8">
+        <animate attributeName="cy" from="-10" to="345" dur="8.8s" begin="-2s" repeatCount="indefinite" />
       </circle>
-      <circle cx="275" cy="-10" r="2.8" opacity="0.85">
-        <animate attributeName="cy" from="-10" to="345" dur="6.8s" begin="-4s" repeatCount="indefinite" />
-        <animate attributeName="cx" values="275;260;280;275" dur="6.8s" begin="-4s" repeatCount="indefinite" />
+      <circle cx="290" cy="-10" r="3.0" opacity="0.9">
+        <animate attributeName="cy" from="-10" to="345" dur="6.9s" begin="-4s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="290;276;296;290" dur="6.9s" begin="-4s" repeatCount="indefinite" />
       </circle>
-      <circle cx="385" cy="-10" r="2.1" opacity="0.75">
-        <animate attributeName="cy" from="-10" to="345" dur="9.2s" begin="-1s" repeatCount="indefinite" />
+      <circle cx="405" cy="-10" r="2.3" opacity="0.8">
+        <animate attributeName="cy" from="-10" to="345" dur="9.4s" begin="-1s" repeatCount="indefinite" />
       </circle>
-      <circle cx="495" cy="-10" r="2.5" opacity="0.8">
-        <animate attributeName="cy" from="-10" to="345" dur="7.5s" begin="-5s" repeatCount="indefinite" />
-        <animate attributeName="cx" values="495;510;490;495" dur="7.5s" begin="-5s" repeatCount="indefinite" />
+      <circle cx="515" cy="-10" r="2.7" opacity="0.85">
+        <animate attributeName="cy" from="-10" to="345" dur="7.6s" begin="-5s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="515;528;510;515" dur="7.6s" begin="-5s" repeatCount="indefinite" />
       </circle>
-      <circle cx="595" cy="-10" r="2.2" opacity="0.75">
-        <animate attributeName="cy" from="-10" to="345" dur="8.4s" begin="-3s" repeatCount="indefinite" />
+      <circle cx="620" cy="-10" r="2.4" opacity="0.85">
+        <animate attributeName="cy" from="-10" to="345" dur="8.5s" begin="-3s" repeatCount="indefinite" />
       </circle>
-      <circle cx="695" cy="-10" r="2.9" opacity="0.85">
-        <animate attributeName="cy" from="-10" to="345" dur="6.6s" begin="-2.5s" repeatCount="indefinite" />
-        <animate attributeName="cx" values="695;680;702;695" dur="6.6s" begin="-2.5s" repeatCount="indefinite" />
+      <circle cx="725" cy="-10" r="3.0" opacity="0.9">
+        <animate attributeName="cy" from="-10" to="345" dur="6.8s" begin="-2.5s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="725;712;734;725" dur="6.8s" begin="-2.5s" repeatCount="indefinite" />
       </circle>
-      <circle cx="810" cy="-10" r="2.3" opacity="0.8">
-        <animate attributeName="cy" from="-10" to="345" dur="7.9s" begin="-6s" repeatCount="indefinite" />
+      <circle cx="835" cy="-10" r="2.5" opacity="0.85">
+        <animate attributeName="cy" from="-10" to="345" dur="8.0s" begin="-6s" repeatCount="indefinite" />
       </circle>
-      <circle cx="885" cy="-10" r="2.5" opacity="0.8">
-        <animate attributeName="cy" from="-10" to="345" dur="7.2s" begin="-1.5s" repeatCount="indefinite" />
+      <circle cx="895" cy="-10" r="2.6" opacity="0.85">
+        <animate attributeName="cy" from="-10" to="345" dur="7.3s" begin="-1.5s" repeatCount="indefinite" />
       </circle>
     </g>
   </g>
 
-  <!-- Frosted Card Border -->
-  <rect x="2" y="2" width="916" height="336" rx="18" ry="18" fill="none" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.5" />
+  <!-- Soft Warm Border -->
+  <rect x="2" y="2" width="916" height="336" rx="18" ry="18" fill="none" stroke="#d6cfc7" stroke-width="1.5" />
 </svg>
