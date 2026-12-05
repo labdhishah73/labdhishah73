@@ -1,11 +1,3 @@
-<div align="center">
-  <img src="./assets/calico-winter.svg" alt="Labdhi Shah — Winter Calico Cat Banner" width="100%" />
-</div>
-
-<br />
-
-<img src="./assets/snow-divider.svg" width="100%" alt="Divider" />
-
 ### Project Journey
 
 ```mermaid
