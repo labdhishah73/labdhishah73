@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="./assets/cat-winter-hero.svg" alt="Labdhi Shah — Winter Calico Cat Banner" width="100%" />
+  <img src="./assets/calico-winter.svg" alt="Labdhi Shah — Winter Calico Cat Banner" width="100%" />
 </div>
 
 <br />
 
 <img src="./assets/snow-divider.svg" width="100%" alt="Divider" />
 
-### My Tech Journey
+### Project Journey
 
 ```mermaid
 %%{init: {
@@ -24,31 +24,32 @@
   }
 }}%%
 timeline
-    title Labdhi Shah — learning & building path
-    2025 : Started BTech CSE (AI & DS) at MIT-WPU, Pune
-         : Foundations in Python, C++, Data Structures & Web
-    Mar – Jul 2026 : TEDx MIT-WPU Website (React · 200+ registrations)
-                   : Terrain Research — Tapi & Godavari Rainfall Bias
-                   : AViNYA & CSI Tech Teams (VishwaNova · Technovision)
-    Aug – Oct 2026 : VibePune — CV (YOLOv8, SegFormer, CLIP) + H3 Grids
-                   : Loan Risk Prediction Platform (FastAPI · React · PG)
-                   : SIH 2026 (SAMAY) · DSA in C++ Roadmap
-    Nov – Dec 2026 : Mentoring Breadcrumb (AI DSA Tutor) · DawaiCheck
-                   : Terrain Stage 2 (XGBoost, RF, BMA) · Stage 3
-                   : New GitHub @labdhishah73
+    title Labdhi Shah — Project Timeline
+    Early 2026 : Terrain — Satellite Rainfall Bias Analysis (Tapi & Godavari)
+               : Stage 1 diagnostics (CC, RMSE, PBIAS, KGE, DPBA)
+    Aug – Sep 2026 : VibePune — AI Neighbourhood Intelligence on H3 Grids
+                   : Algorithm Visualizer (Interactive JS)
+                   : SAMAY — Offline-first MSP Slot Booking (Ed25519)
+    Oct – Nov 2026 : AI-ML Intelligent Dead Reckoning System
+                   : Loan Risk Prediction Platform (62-feat RF · FastAPI · React)
+                   : Breadcrumb (AI Coding & DSA Tutor) · DawaiCheck
+    Dec 2026 : Terrain Stage 2 (XGBoost, RF, BMA) · Stage 3
+             : AQI Analysis & VibePune Conversational Layer
 ```
 
 <img src="./assets/snow-divider.svg" width="100%" alt="Divider" />
 
-### Featured Projects
+### Projects
 
-| Project | Focus | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| **Terrain** *(Research)* | Satellite precipitation bias analysis & merging across Tapi & Godavari basins | `Python` `XGBoost` `Random Forest` `BMA` `GeoPandas` |
+| **Terrain** | Satellite precipitation bias analysis & merging across Tapi & Godavari basins | `Python` `XGBoost` `Random Forest` `BMA` `GeoPandas` |
 | **VibePune** | AI neighbourhood intelligence & relocation assistant on H3 hexagonal grids | `YOLOv8` `SegFormer` `CLIP` `H3` `Streamlit` |
 | **Loan Risk Prediction Platform** | Full-stack loan risk assessment (62-feature RF classifier + RBAC) | `Scikit-learn` `FastAPI` `React` `PostgreSQL` |
-| **Breadcrumb** *(Mentoring)* | AI coding & DSA tutor that guides without handing over answers | `Python` `C++` `AI / DSA` |
-| **SAMAY** *(SIH 2026)* | Offline-first MSP procurement slot-booking with Ed25519 tokens | `System Design` `Ed25519` |
+| **AI-ML Dead Reckoning System** | Intelligent navigation & dead reckoning with ML | `Python` `HTML` `ML` |
+| **Algorithm Visualizer** | Interactive pathfinding & algorithm visualization | `JavaScript` `HTML` `CSS` |
+| **Breadcrumb** | AI coding & DSA tutor that guides without handing over answers | `Python` `C++` `AI / DSA` |
+| **SAMAY** | Offline-first MSP procurement slot-booking with Ed25519 tokens | `System Design` `Ed25519` |
 
 <img src="./assets/snow-divider.svg" width="100%" alt="Divider" />
 
