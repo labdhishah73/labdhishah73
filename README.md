@@ -32,7 +32,7 @@ timeline
                    : SAMAY — Offline-first MSP Slot Booking (Ed25519)
     Oct – Nov 2026 : AI-ML Intelligent Dead Reckoning System
                    : Loan Risk Prediction Platform (62-feat RF · FastAPI · React)
-                   : Breadcrumb (Mentor) · DawaiCheck (Mentee)
+                   : Breadcrumb (AI Coding & DSA Tutor)
     Dec 2026 : Terrain Stage 2 (XGBoost, RF, BMA) · Stage 3
              : AQI Analysis & VibePune Conversational Layer
 ```
