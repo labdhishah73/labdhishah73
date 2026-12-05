@@ -25,16 +25,30 @@
 }}%%
 timeline
     title ❄️ Labdhi Shah — learning & building path
-    Jun 2025 : Joined GitHub (@labdhishah73)
-             : Foundations in Python, Web & Data Science
-    May – Sep 2026 : First profile & core builds (labdhi)
-                   : Interactive Algorithm Visualizer (JavaScript)
-    Oct 2026 : AI/ML Intelligent Dead Reckoning System
-             : Exploring applied ML & intelligent systems
-    Dec 2026 ❄️ : AQI Analysis & SPP Bias Tapi-Godavari
-                : Prediction of Loan Risk & Vibe_Pune
-                : Snowy Winter Profile Launch ☃️
+    2025 : Started BTech CSE (AI & DS) at MIT-WPU (CGPA 9.7)
+         : Silver Medalist · Future Tech Olympiad (AIR 30)
+    Mar – Jul 2026 : TEDx MIT-WPU Website (React · 200+ registrations)
+                   : Terrain Research — Tapi & Godavari Rainfall Bias
+                   : AViNYA & CSI Tech Teams (VishwaNova · Technovision)
+    Aug – Oct 2026 : VibePune — CV (YOLOv8, SegFormer, CLIP) + H3 Grids
+                   : Intervenix — Loan Risk Platform (FastAPI · React · PG)
+                   : SIH 2026 (SAMAY) · DSA in C++ Roadmap
+    Nov – Dec 2026 ❄️ : Mentoring Breadcrumb (AI DSA Tutor) · DawaiCheck
+                      : Terrain Stage 2 (XGBoost, RF, BMA) · Stage 3
+                      : Snowy Profile Launch @labdhishah73 ☃️
 ```
+
+<img src="./assets/snow-divider.svg" width="100%" alt="Snowy Divider" />
+
+### ☃️ Featured Projects
+
+| Project | Focus | Stack |
+|---|---|---|
+| **Terrain** *(Research)* | Satellite precipitation bias analysis & merging across Tapi & Godavari basins | `Python` `XGBoost` `Random Forest` `BMA` `GeoPandas` |
+| **VibePune** | AI neighbourhood intelligence & relocation assistant on H3 hexagonal grids | `YOLOv8` `SegFormer` `CLIP` `H3` `Streamlit` |
+| **Intervenix** | Full-stack loan risk prediction (62-feature RF classifier + RBAC) | `Scikit-learn` `FastAPI` `React` `PostgreSQL` |
+| **Breadcrumb** *(Mentoring)* | AI coding & DSA tutor that guides without handing over answers | `Python` `C++` `AI/DSA` |
+| **SAMAY** *(SIH 2026)* | Offline-first MSP procurement slot-booking with Ed25519 tokens | `System Design` `Ed25519` |
 
 <img src="./assets/snow-divider.svg" width="100%" alt="Snowy Divider" />
 
@@ -54,8 +68,16 @@ timeline
 <br />
 
 <div align="center">
+  <a href="https://linkedin.com/in/labdhi--shah">
+    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+  </a>
+  <a href="mailto:Labdhi.gautam.shah@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=7dd3fc" alt="Email" />
+  </a>
+  <a href="https://github.com/perfectcomputing">
+    <img src="https://img.shields.io/badge/Earlier%20GitHub-0f172a?style=for-the-badge&logo=github&logoColor=bae6fd" alt="Earlier GitHub" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=labdhishah73&label=Snowy+Visitors&color=38bdf8&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Season-Winter%202026-0ea5e9?style=for-the-badge&logo=snowflake&logoColor=white" alt="Winter 2026" />
   <br /><br />
-  <sub>❄️ Stay warm & keep shipping — Winter 2026 ☃️</sub>
+  <sub>❄️ Stay warm &amp; keep shipping — Winter 2026 ☃️</sub>
 </div>
