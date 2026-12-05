@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="100%" height="280" role="img" aria-label="Winter Wonderland Banner for Labdhi">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#070b19" />
+      <stop offset="55%" stop-color="#0f1b33" />
+      <stop offset="100%" stop-color="#1b3154" />
+    </linearGradient>
+
+    <linearGradient id="auroraGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="35%" stop-color="#22d3ee" stop-opacity="0.18" />
+      <stop offset="65%" stop-color="#818cf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="hillBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+
+    <linearGradient id="hillFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#7dd3fc" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="900" height="280" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Night Sky -->
+    <rect width="900" height="280" fill="url(#skyGrad)" />
+
+    <!-- Subtle Aurora Ribbon -->
+    <path d="M-50,95 Q220,35 450,85 T950,65 L950,145 Q650,170 430,125 T-50,145 Z" fill="url(#auroraGrad)">
+      <animate attributeName="d" dur="12s" repeatCount="indefinite"
+        values="M-50,95 Q220,35 450,85 T950,65 L950,145 Q650,170 430,125 T-50,145 Z;
+                M-50,80 Q240,65 470,55 T950,90 L950,155 Q660,135 440,145 T-50,130 Z;
+                M-50,95 Q220,35 450,85 T950,65 L950,145 Q650,170 430,125 T-50,145 Z" />
+    </path>
+
+    <!-- Twinkling Stars -->
+    <g fill="#e0f2fe">
+      <circle cx="85" cy="42" r="1.4" opacity="0.7">
+        <animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="165" cy="70" r="1.1" opacity="0.6">
+        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="240" cy="32" r="1.6" opacity="0.8">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="340" cy="58" r="1.2" opacity="0.5">
+        <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.7s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="495" cy="28" r="1.5" opacity="0.8">
+        <animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="585" cy="64" r="1.1" opacity="0.6">
+        <animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="660" cy="36" r="1.4" opacity="0.7">
+        <animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.9s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="740" cy="82" r="1.2" opacity="0.5">
+        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.9s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Crescent Moon + Glow -->
+    <circle cx="805" cy="58" r="48" fill="url(#moonGlow)" />
+    <path d="M812,35 A22,22 0 1,0 828,72 A17,17 0 1,1 812,35 Z" fill="#f0f9ff" filter="url(#softGlow)" />
+
+    <!-- Back Snowy Hills -->
+    <path d="M0,218 Q180,172 380,208 T760,192 T900,212 L900,280 L0,280 Z" fill="url(#hillBack)" opacity="0.75" />
+
+    <!-- Pine Trees (Left & Right Clusters) -->
+    <g fill="#0f2942">
+      <!-- Left cluster -->
+      <polygon points="48,225 66,170 84,225" />
+      <polygon points="52,203 66,162 80,203" fill="#163859" />
+      <polygon points="82,232 97,188 112,232" />
+      <polygon points="85,213 97,180 109,213" fill="#163859" />
+      <polygon points="116,236 128,200 140,236" fill="#163859" />
+      <!-- Right cluster -->
+      <polygon points="755,232 770,185 785,232" />
+      <polygon points="758,212 770,176 782,212" fill="#163859" />
+      <polygon points="822,228 842,168 862,228" />
+      <polygon points="826,205 842,158 858,205" fill="#163859" />
+    </g>
+
+    <!-- Cute Snowman on the Right -->
+    <g transform="translate(796, 206)">
+      <!-- Body -->
+      <circle cx="0" cy="24" r="15" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+      <circle cx="0" cy="4" r="11" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+      <!-- Scarf -->
+      <rect x="-9" y="12" width="18" height="4" rx="2" fill="#38bdf8" />
+      <rect x="4" y="14" width="4" height="9" rx="1.5" fill="#0284c7" />
+      <!-- Eyes & Nose -->
+      <circle cx="-3.5" cy="2" r="1.2" fill="#0f172a" />
+      <circle cx="3.5" cy="2" r="1.2" fill="#0f172a" />
+      <polygon points="0,4 7,5.5 0,7" fill="#fb923c" />
+      <!-- Hat -->
+      <rect x="-10" y="-7" width="20" height="3" rx="1.5" fill="#1e293b" />
+      <rect x="-6.5" y="-16" width="13" height="10" rx="2" fill="#1e293b" />
+    </g>
+
+    <!-- Front Snowy Hill -->
+    <path d="M0,235 Q220,205 460,234 T900,226 L900,280 L0,280 Z" fill="url(#hillFront)" />
+
+    <!-- Center Typography -->
+    <g text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+      <text x="450" y="116" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="0.5" filter="url(#softGlow)">
+        Hey there, I'm Labdhi! ❄️
+      </text>
+      <text x="450" y="150" font-size="16" font-weight="500" fill="#bae6fd" letter-spacing="0.4">
+        @labdhishah73  •  Building cool things in a winter wonderland
+      </text>
+    </g>
+
+    <!-- Falling Snowflakes (Layer 1: Larger, closer) -->
+    <g fill="#ffffff">
+      <circle cx="65" cy="-10" r="3" opacity="0.9">
+        <animate attributeName="cy" from="-10" to="290" dur="6.5s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="65;80;60;65" dur="6.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="150" cy="-10" r="2.5" opacity="0.85">
+        <animate attributeName="cy" from="-10" to="290" dur="7.8s" begin="-2s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="150;135;155;150" dur="7.8s" begin="-2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="235" cy="-10" r="3.2" opacity="0.9">
+        <animate attributeName="cy" from="-10" to="290" dur="6.0s" begin="-4s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="235;252;230;235" dur="6.0s" begin="-4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="320" cy="-10" r="2.4" opacity="0.8">
+        <animate attributeName="cy" from="-10" to="290" dur="8.2s" begin="-1s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="320;305;325;320" dur="8.2s" begin="-1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="410" cy="-10" r="2.8" opacity="0.85">
+        <animate attributeName="cy" from="-10" to="290" dur="7.1s" begin="-5s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="410;425;405;410" dur="7.1s" begin="-5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="505" cy="-10" r="3.1" opacity="0.9">
+        <animate attributeName="cy" from="-10" to="290" dur="6.8s" begin="-3s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="505;490;510;505" dur="6.8s" begin="-3s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="595" cy="-10" r="2.5" opacity="0.85">
+        <animate attributeName="cy" from="-10" to="290" dur="7.5s" begin="-6s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="595;610;590;595" dur="7.5s" begin="-6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="685" cy="-10" r="3.3" opacity="0.9">
+        <animate attributeName="cy" from="-10" to="290" dur="6.3s" begin="-1.5s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="685;670;690;685" dur="6.3s" begin="-1.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="775" cy="-10" r="2.6" opacity="0.8">
+        <animate attributeName="cy" from="-10" to="290" dur="8.0s" begin="-4.5s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="775;790;770;775" dur="8.0s" begin="-4.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="855" cy="-10" r="2.9" opacity="0.85">
+        <animate attributeName="cy" from="-10" to="290" dur="6.9s" begin="-2.5s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="855;840;860;855" dur="6.9s" begin="-2.5s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Falling Snowflakes (Layer 2: Smaller, softer, slower) -->
+    <g fill="#e0f2fe">
+      <circle cx="30" cy="-10" r="1.6" opacity="0.6">
+        <animate attributeName="cy" from="-10" to="290" dur="10.5s" begin="-3s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="110" cy="-10" r="1.8" opacity="0.55">
+        <animate attributeName="cy" from="-10" to="290" dur="11.2s" begin="-7s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="195" cy="-10" r="1.5" opacity="0.65">
+        <animate attributeName="cy" from="-10" to="290" dur="9.8s" begin="-1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="280" cy="-10" r="1.9" opacity="0.6">
+        <animate attributeName="cy" from="-10" to="290" dur="10.8s" begin="-5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="365" cy="-10" r="1.6" opacity="0.55">
+        <animate attributeName="cy" from="-10" to="290" dur="11.5s" begin="-8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="455" cy="-10" r="1.7" opacity="0.65">
+        <animate attributeName="cy" from="-10" to="290" dur="9.5s" begin="-2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="545" cy="-10" r="1.5" opacity="0.6">
+        <animate attributeName="cy" from="-10" to="290" dur="10.2s" begin="-6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="640" cy="-10" r="1.8" opacity="0.55">
+        <animate attributeName="cy" from="-10" to="290" dur="11.0s" begin="-4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="725" cy="-10" r="1.6" opacity="0.65">
+        <animate attributeName="cy" from="-10" to="290" dur="9.9s" begin="-9s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="815" cy="-10" r="1.7" opacity="0.6">
+        <animate attributeName="cy" from="-10" to="290" dur="10.6s" begin="-3.5s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Subtle Frost Border -->
+    <rect x="0.75" y="0.75" width="898.5" height="278.5" rx="15.5" ry="15.5" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5" />
+  </g>
+</svg>
