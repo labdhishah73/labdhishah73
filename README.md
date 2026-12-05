@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="./assets/neofetch-snow.svg" alt="Labdhi Shah — Snowy Terminal Profile" width="100%" />
+  <img src="./assets/cat-winter-hero.svg" alt="Labdhi Shah — Cozy Cat & Winter Night Banner" width="100%" />
 </div>
 
 <br />
 
 <img src="./assets/snow-divider.svg" width="100%" alt="Snowy Divider" />
 
-### ❄️ My Tech Journey
+### 🐾 My Tech Journey
 
 ```mermaid
 %%{init: {
@@ -31,22 +31,22 @@ timeline
                    : Terrain Research — Tapi & Godavari Rainfall Bias
                    : AViNYA & CSI Tech Teams (VishwaNova · Technovision)
     Aug – Oct 2026 : VibePune — CV (YOLOv8, SegFormer, CLIP) + H3 Grids
-                   : Intervenix — Loan Risk Platform (FastAPI · React · PG)
+                   : Loan Risk Prediction Platform (FastAPI · React · PG)
                    : SIH 2026 (SAMAY) · DSA in C++ Roadmap
     Nov – Dec 2026 ❄️ : Mentoring Breadcrumb (AI DSA Tutor) · DawaiCheck
                       : Terrain Stage 2 (XGBoost, RF, BMA) · Stage 3
-                      : Snowy Profile Launch @labdhishah73 ☃️
+                      : Cat & Winter Profile Launch @labdhishah73 🐾
 ```
 
 <img src="./assets/snow-divider.svg" width="100%" alt="Snowy Divider" />
 
-### ☃️ Featured Projects
+### ❄️ Featured Projects
 
 | Project | Focus | Stack |
 |---|---|---|
 | **Terrain** *(Research)* | Satellite precipitation bias analysis & merging across Tapi & Godavari basins | `Python` `XGBoost` `Random Forest` `BMA` `GeoPandas` |
 | **VibePune** | AI neighbourhood intelligence & relocation assistant on H3 hexagonal grids | `YOLOv8` `SegFormer` `CLIP` `H3` `Streamlit` |
-| **Intervenix** | Full-stack loan risk prediction (62-feature RF classifier + RBAC) | `Scikit-learn` `FastAPI` `React` `PostgreSQL` |
+| **Loan Risk Prediction Platform** | Full-stack loan risk assessment (62-feature RF classifier + RBAC) | `Scikit-learn` `FastAPI` `React` `PostgreSQL` |
 | **Breadcrumb** *(Mentoring)* | AI coding & DSA tutor that guides without handing over answers | `Python` `C++` `AI/DSA` |
 | **SAMAY** *(SIH 2026)* | Offline-first MSP procurement slot-booking with Ed25519 tokens | `System Design` `Ed25519` |
 
@@ -79,5 +79,5 @@ timeline
   </a>
   <img src="https://komarev.com/ghpvc/?username=labdhishah73&label=Snowy+Visitors&color=38bdf8&style=for-the-badge" alt="Profile Views" />
   <br /><br />
-  <sub>❄️ Stay warm &amp; keep shipping — Winter 2026 ☃️</sub>
+  <sub>🐾 Stay warm &amp; keep shipping — Winter 2026 ❄️</sub>
 </div>
